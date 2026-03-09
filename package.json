@@ -1,0 +1,53 @@
+{
+  "name": "minano-user",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format": "prettier --check ./ --write && eslint --ignore-path .eslintignore --fix",
+    "swagger-gen": "node --env-file .env src/services/codegen.mjs && yarn run format"
+  },
+  "dependencies": {
+    "@svgr/webpack": "^8.1.0",
+    "@tanstack/react-query": "^5.90.11",
+    "axios": "1.13.2",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.2.3",
+    "idb-keyval": "^6.2.2",
+    "lodash": "^4.17.21",
+    "next": "16.0.7",
+    "next-intl": "^4.5.7",
+    "next-nprogress-bar": "^2.4.3",
+    "playwright": "^1.57.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@next/eslint-plugin-next": "^16.0.6",
+    "@playwright/test": "^1.57.0",
+    "@types/lodash": "^4.17.21",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@typescript-eslint/eslint-plugin": "^8.48.1",
+    "@typescript-eslint/parser": "^8.48.1",
+    "autoprefixer": "^10.4.22",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "16.0.6",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-react": "^7.37.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "husky": "^9.1.6",
+    "lint-staged": "^16.2.7",
+    "postcss": "^8.5.6",
+    "prettier": "^3.7.3",
+    "swagger-typescript-api": "^13.2.16",
+    "typescript": "^5.9.3"
+  }
+}
